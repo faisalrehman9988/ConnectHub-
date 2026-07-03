@@ -1,0 +1,7 @@
+{
+    "require": {
+        "firebase/php-jwt": "^7.1",
+        "twilio/sdk": "^8.11",
+        "phpmailer/phpmailer": "^7.1"
+    }
+}
